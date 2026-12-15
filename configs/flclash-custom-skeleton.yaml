@@ -1,0 +1,453 @@
+proxy-groups:
+- name: 手动选择
+  type: select
+  icon: https://cdn.jsdmirror.com/gh/AIsouler/MyClash@main/Icons/svg/Static.svg
+  proxies:
+  - 香港组
+  - 日本组
+  - 新加坡组
+  - 台湾组
+  - 美国组
+  - 其他组
+  - DIRECT
+  - REJECT
+- name: Cloudflare Challenges
+  type: select
+  icon: https://cdn.jsdelivr.net/gh/ZaneZhanghz/bettbox-scripts@main/icons/cloudflare-orange.svg
+  proxies:
+  - 手动选择
+  - 香港组
+  - 日本组
+  - 新加坡组
+  - 台湾组
+  - 美国组
+  - 其他组
+  - DIRECT
+  - REJECT
+- name: Claude
+  type: select
+  icon: https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/claude.svg
+  proxies:
+  - 手动选择
+  - 香港组
+  - 日本组
+  - 新加坡组
+  - 台湾组
+  - 美国组
+  - 其他组
+  - DIRECT
+  - REJECT
+- name: OpenAi
+  type: select
+  icon: https://cdn.jsdmirror.com/gh/AIsouler/MyClash@main/Icons/svg/OpenAI.svg
+  proxies:
+  - 手动选择
+  - 香港组
+  - 日本组
+  - 新加坡组
+  - 台湾组
+  - 美国组
+  - 其他组
+  - DIRECT
+  - REJECT
+- name: Google/Gemini
+  type: select
+  icon: https://cdn.jsdmirror.com/gh/AIsouler/MyClash@main/Icons/svg/Google.svg
+  proxies:
+  - 手动选择
+  - 香港组
+  - 日本组
+  - 新加坡组
+  - 台湾组
+  - 美国组
+  - 其他组
+  - DIRECT
+  - REJECT
+- name: FCM
+  type: select
+  icon: https://cdn.jsdelivr.net/gh/ZaneZhanghz/bettbox-scripts@main/icons/megaphone-3d.png
+  proxies:
+  - 手动选择
+  - 香港组
+  - 日本组
+  - 新加坡组
+  - 台湾组
+  - 美国组
+  - 其他组
+  - DIRECT
+  - REJECT
+- name: Manus
+  type: select
+  icon: https://cdn.jsdmirror.com/gh/AIsouler/MyClash@main/Icons/svg/Server.svg
+  proxies:
+  - 手动选择
+  - 香港组
+  - 日本组
+  - 新加坡组
+  - 台湾组
+  - 美国组
+  - 其他组
+  - DIRECT
+  - REJECT
+- name: Meta/Muse
+  type: select
+  icon: https://cdn.jsdmirror.com/gh/AIsouler/MyClash@main/Icons/svg/Meta.svg
+  proxies:
+  - 手动选择
+  - 香港组
+  - 日本组
+  - 新加坡组
+  - 台湾组
+  - 美国组
+  - 其他组
+  - DIRECT
+  - REJECT
+- name: hark
+  type: select
+  icon: https://cdn.jsdmirror.com/gh/AIsouler/MyClash@main/Icons/svg/Stack.svg
+  proxies:
+  - 手动选择
+  - 香港组
+  - 日本组
+  - 新加坡组
+  - 台湾组
+  - 美国组
+  - 其他组
+  - DIRECT
+  - REJECT
+- name: X/Grok
+  type: select
+  icon: https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/x.svg
+  proxies:
+  - 手动选择
+  - 香港组
+  - 日本组
+  - 新加坡组
+  - 台湾组
+  - 美国组
+  - 其他组
+  - DIRECT
+  - REJECT
+- name: Social
+  type: select
+  icon: https://cdn.jsdmirror.com/gh/AIsouler/MyClash@main/Icons/svg/Telegram.svg
+  proxies:
+  - 手动选择
+  - 香港组
+  - 日本组
+  - 新加坡组
+  - 台湾组
+  - 美国组
+  - 其他组
+  - DIRECT
+  - REJECT
+- name: Brokerage
+  type: select
+  icon: https://cdn.jsdelivr.net/gh/ZaneZhanghz/bettbox-scripts@main/icons/ibkr-mark.svg
+  proxies:
+  - 手动选择
+  - 香港组
+  - 日本组
+  - 新加坡组
+  - 台湾组
+  - 美国组
+  - 其他组
+  - DIRECT
+  - REJECT
+- name: Daily
+  type: select
+  icon: https://cdn.jsdmirror.com/gh/AIsouler/MyClash@main/Icons/svg/GitHub.svg
+  proxies:
+  - 手动选择
+  - 香港组
+  - 日本组
+  - 新加坡组
+  - 台湾组
+  - 美国组
+  - 其他组
+  - DIRECT
+  - REJECT
+- name: Shopping
+  type: select
+  icon: https://cdn.jsdelivr.net/npm/lucide-static@latest/icons/shopping-cart.svg
+  proxies:
+  - 手动选择
+  - 香港组
+  - 日本组
+  - 新加坡组
+  - 台湾组
+  - 美国组
+  - 其他组
+  - DIRECT
+  - REJECT
+- name: 51cg
+  type: select
+  icon: https://cdn.jsdmirror.com/gh/AIsouler/MyClash@main/Icons/svg/EHentai.svg
+  proxies:
+  - 手动选择
+  - 香港组
+  - 日本组
+  - 新加坡组
+  - 台湾组
+  - 美国组
+  - 其他组
+  - DIRECT
+  - REJECT
+- name: WebRtc拦截
+  type: select
+  icon: https://cdn.jsdelivr.net/gh/ZaneZhanghz/bettbox-scripts@main/icons/ban-red.svg
+  proxies:
+  - REJECT
+  - DIRECT
+- name: Wise/iFast
+  type: select
+  icon: https://cdn.jsdelivr.net/gh/ZaneZhanghz/bettbox-scripts@main/icons/wise-green.svg
+  proxies:
+  - DIRECT
+  - REJECT
+- name: Apple
+  type: select
+  icon: https://cdn.jsdmirror.com/gh/AIsouler/MyClash@main/Icons/svg/Apple.svg
+  proxies:
+  - DIRECT
+  - REJECT
+- name: Microsoft
+  type: select
+  icon: https://cdn.jsdmirror.com/gh/AIsouler/MyClash@main/Icons/svg/Microsoft.svg
+  proxies:
+  - DIRECT
+  - REJECT
+- name: 香港组
+  type: select
+  icon: https://cdn.jsdmirror.com/gh/AIsouler/MyClash@main/Icons/svg/HongKong.svg
+  proxies:
+  - DIRECT
+  - REJECT
+- name: 日本组
+  type: select
+  icon: https://cdn.jsdmirror.com/gh/AIsouler/MyClash@main/Icons/svg/Japan.svg
+  proxies:
+  - DIRECT
+  - REJECT
+- name: 新加坡组
+  type: select
+  icon: https://cdn.jsdmirror.com/gh/AIsouler/MyClash@main/Icons/svg/Singapore.svg
+  proxies:
+  - DIRECT
+  - REJECT
+- name: 台湾组
+  type: select
+  icon: https://cdn.jsdmirror.com/gh/AIsouler/MyClash@main/Icons/svg/Taiwan.svg
+  proxies:
+  - DIRECT
+  - REJECT
+- name: 美国组
+  type: select
+  icon: https://cdn.jsdmirror.com/gh/AIsouler/MyClash@main/Icons/svg/America.svg
+  proxies:
+  - DIRECT
+  - REJECT
+- name: 其他组
+  type: select
+  icon: https://cdn.jsdmirror.com/gh/AIsouler/MyClash@main/Icons/svg/WorldMap.svg
+  proxies:
+  - DIRECT
+  - REJECT
+- name: 国内直连
+  type: select
+  icon: https://cdn.jsdmirror.com/gh/AIsouler/MyClash@main/Icons/svg/China.svg
+  proxies:
+  - DIRECT
+  - REJECT
+- name: 国外穿墙
+  type: select
+  icon: https://cdn.jsdmirror.com/gh/AIsouler/MyClash@main/Icons/svg/Proxy.svg
+  proxies:
+  - 手动选择
+  - DIRECT
+  - REJECT
+rules:
+- DST-PORT,3478,WebRtc拦截
+- DST-PORT,5349,WebRtc拦截
+- DST-PORT,19302,WebRtc拦截
+- AND,((NETWORK,UDP),(DST-PORT,443),(NOT,((OR,((GEOSITE,cn),(GEOSITE,private),(GEOIP,CN,no-resolve),(GEOIP,private,no-resolve)))))),REJECT
+- DOMAIN-SUFFIX,challenges.cloudflare.com,Cloudflare Challenges
+- DOMAIN-SUFFIX,anthropic.com,Claude
+- DOMAIN-SUFFIX,claude.ai,Claude
+- DOMAIN-SUFFIX,claude.com,Claude
+- DOMAIN-SUFFIX,claudeusercontent.com,Claude
+- DOMAIN-SUFFIX,anthropicusercontent.com,Claude
+- DOMAIN-SUFFIX,clau.de,Claude
+- GEOSITE,anthropic,Claude
+- DOMAIN-SUFFIX,openai.com,OpenAi
+- DOMAIN-SUFFIX,chatgpt.com,OpenAi
+- DOMAIN-SUFFIX,chat.com,OpenAi
+- DOMAIN-SUFFIX,ai.com,OpenAi
+- DOMAIN-SUFFIX,sora.com,OpenAi
+- DOMAIN-SUFFIX,oaistatic.com,OpenAi
+- DOMAIN-SUFFIX,oaiusercontent.com,OpenAi
+- DOMAIN-SUFFIX,openaiapi-site.azureedge.net,OpenAi
+- DOMAIN-SUFFIX,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,OpenAi
+- DOMAIN-SUFFIX,openaicomproductionae4b.blob.core.windows.net,OpenAi
+- DOMAIN-SUFFIX,production-openaicom-storage.azureedge.net,OpenAi
+- GEOSITE,openai,OpenAi
+- DOMAIN-SUFFIX,mtalk.google.com,FCM
+- DOMAIN-SUFFIX,firebaseinstallations.googleapis.com,FCM
+- DOMAIN-SUFFIX,firebase.googleapis.com,FCM
+- DOMAIN-SUFFIX,fcm.googleapis.com,FCM
+- DOMAIN-SUFFIX,google.com,Google/Gemini
+- DOMAIN-SUFFIX,googleapis.com,Google/Gemini
+- DOMAIN-SUFFIX,gstatic.com,Google/Gemini
+- DOMAIN-SUFFIX,gvt1.com,Google/Gemini
+- DOMAIN-SUFFIX,gvt2.com,Google/Gemini
+- DOMAIN-SUFFIX,gvt3.com,Google/Gemini
+- DOMAIN-SUFFIX,ggpht.com,Google/Gemini
+- DOMAIN-SUFFIX,googleusercontent.com,Google/Gemini
+- DOMAIN-SUFFIX,googlevideo.com,Google/Gemini
+- DOMAIN-SUFFIX,ytimg.com,Google/Gemini
+- DOMAIN-SUFFIX,youtube.com,Google/Gemini
+- DOMAIN-SUFFIX,youtu.be,Google/Gemini
+- DOMAIN-SUFFIX,withgoogle.com,Google/Gemini
+- DOMAIN-SUFFIX,goog,Google/Gemini
+- DOMAIN-SUFFIX,goo.gl,Google/Gemini
+- DOMAIN-SUFFIX,recaptcha.net,Google/Gemini
+- DOMAIN-SUFFIX,g.co,Google/Gemini
+- DOMAIN-SUFFIX,ai.google.dev,Google/Gemini
+- GEOSITE,google,Google/Gemini
+- DOMAIN-SUFFIX,manus.im,Manus
+- DOMAIN-SUFFIX,manus.ai,Manus
+- DOMAIN-SUFFIX,manuscdn.com,Manus
+- DOMAIN-SUFFIX,manusstatic.com,Manus
+- DOMAIN-SUFFIX,manus.space,Manus
+- DOMAIN-SUFFIX,cue.so,Manus
+- DOMAIN-SUFFIX,cue.im,Manus
+- DOMAIN-SUFFIX,cueusercontent.com,Manus
+- DOMAIN-SUFFIX,cue.ai,Manus
+- DOMAIN-SUFFIX,cue.com,Manus
+- DOMAIN-SUFFIX,facebook.com,Meta/Muse
+- DOMAIN-SUFFIX,fb.com,Meta/Muse
+- DOMAIN-SUFFIX,fbcdn.net,Meta/Muse
+- DOMAIN-SUFFIX,facebook.net,Meta/Muse
+- DOMAIN-SUFFIX,fbsbx.com,Meta/Muse
+- DOMAIN-SUFFIX,messenger.com,Meta/Muse
+- DOMAIN-SUFFIX,messengercdn.com,Meta/Muse
+- DOMAIN-SUFFIX,m.me,Meta/Muse
+- DOMAIN-SUFFIX,instagram.com,Meta/Muse
+- DOMAIN-SUFFIX,cdninstagram.com,Meta/Muse
+- DOMAIN-SUFFIX,threads.net,Meta/Muse
+- DOMAIN-SUFFIX,whatsapp.com,Meta/Muse
+- DOMAIN-SUFFIX,whatsapp.net,Meta/Muse
+- DOMAIN-SUFFIX,meta.com,Meta/Muse
+- DOMAIN-SUFFIX,meta.ai,Meta/Muse
+- DOMAIN-SUFFIX,muse.ai,Meta/Muse
+- DOMAIN-SUFFIX,metaaivm.com,Meta/Muse
+- DOMAIN-SUFFIX,oculus.com,Meta/Muse
+- DOMAIN-SUFFIX,workplace.com,Meta/Muse
+- GEOSITE,facebook,Meta/Muse
+- GEOSITE,instagram,Meta/Muse
+- GEOSITE,whatsapp,Meta/Muse
+- DOMAIN-SUFFIX,hark.ai,hark
+- DOMAIN-SUFFIX,harkapp.ai,hark
+- DOMAIN-SUFFIX,x.com,X/Grok
+- DOMAIN-SUFFIX,twitter.com,X/Grok
+- DOMAIN-SUFFIX,twimg.com,X/Grok
+- DOMAIN-SUFFIX,t.co,X/Grok
+- DOMAIN-SUFFIX,tweetdeck.com,X/Grok
+- DOMAIN-SUFFIX,x.ai,X/Grok
+- DOMAIN-SUFFIX,grok.com,X/Grok
+- GEOSITE,twitter,X/Grok
+- DOMAIN-SUFFIX,telegram.org,Social
+- DOMAIN-SUFFIX,t.me,Social
+- DOMAIN-SUFFIX,telegra.ph,Social
+- DOMAIN-SUFFIX,telegram.me,Social
+- DOMAIN-SUFFIX,telegram.dog,Social
+- DOMAIN-SUFFIX,telesco.pe,Social
+- DOMAIN-SUFFIX,tdesktop.com,Social
+- DOMAIN-SUFFIX,telegram-cdn.org,Social
+- DOMAIN-SUFFIX,discord.com,Social
+- DOMAIN-SUFFIX,discord.gg,Social
+- DOMAIN-SUFFIX,discord.media,Social
+- DOMAIN-SUFFIX,discord.dev,Social
+- DOMAIN-SUFFIX,discord.gift,Social
+- DOMAIN-SUFFIX,discord.new,Social
+- DOMAIN-SUFFIX,discordapp.com,Social
+- DOMAIN-SUFFIX,discordapp.net,Social
+- DOMAIN-SUFFIX,discordstatus.com,Social
+- GEOSITE,telegram,Social
+- GEOSITE,discord,Social
+- GEOIP,telegram,Social,no-resolve
+- DOMAIN-SUFFIX,interactivebrokers.com,Brokerage
+- DOMAIN-SUFFIX,ibkr.com,Brokerage
+- DOMAIN-SUFFIX,ibllc.com,Brokerage
+- DOMAIN-SUFFIX,schwab.com,Brokerage
+- DOMAIN-SUFFIX,schwabcdn.com,Brokerage
+- DOMAIN-SUFFIX,firstrade.com,Brokerage
+- DOMAIN-SUFFIX,ftstatic.com,Brokerage
+- DOMAIN-SUFFIX,clientam.com,Brokerage
+- DOMAIN-SUFFIX,github.com,Daily
+- DOMAIN-SUFFIX,githubusercontent.com,Daily
+- DOMAIN-SUFFIX,githubassets.com,Daily
+- DOMAIN-SUFFIX,github.io,Daily
+- DOMAIN-SUFFIX,github.dev,Daily
+- DOMAIN-SUFFIX,github.app,Daily
+- DOMAIN-SUFFIX,github.community,Daily
+- DOMAIN-SUFFIX,githubstatus.com,Daily
+- DOMAIN-SUFFIX,ghcr.io,Daily
+- GEOSITE,github,Daily
+- DOMAIN-SUFFIX,ebay.com,Shopping
+- DOMAIN-SUFFIX,ebaystatic.com,Shopping
+- DOMAIN-SUFFIX,ebayimg.com,Shopping
+- DOMAIN-SUFFIX,ebayinc.com,Shopping
+- DOMAIN-SUFFIX,ebaydesc.com,Shopping
+- DOMAIN-SUFFIX,ebayadservices.com,Shopping
+- DOMAIN-SUFFIX,ebayrtm.com,Shopping
+- DOMAIN-SUFFIX,ebay-us.com,Shopping
+- DOMAIN-SUFFIX,amazon.com,Shopping
+- DOMAIN-SUFFIX,media-amazon.com,Shopping
+- DOMAIN-SUFFIX,ssl-images-amazon.com,Shopping
+- DOMAIN-SUFFIX,images-amazon.com,Shopping
+- DOMAIN-SUFFIX,amazontrust.com,Shopping
+- DOMAIN-SUFFIX,amazonpay.com,Shopping
+- DOMAIN-SUFFIX,amazonvideo.com,Shopping
+- DOMAIN-SUFFIX,primevideo.com,Shopping
+- DOMAIN-SUFFIX,51cg1.com,51cg
+- DOMAIN-SUFFIX,wise.com,Wise/iFast
+- DOMAIN-SUFFIX,transferwise.com,Wise/iFast
+- DOMAIN-SUFFIX,wise.jobs,Wise/iFast
+- DOMAIN-SUFFIX,ifastgb.com,Wise/iFast
+- DOMAIN-SUFFIX,ifastcorp.com,Wise/iFast
+- DOMAIN-SUFFIX,ifastnet.com,Wise/iFast
+- DOMAIN-SUFFIX,ifast.com,Wise/iFast
+- DOMAIN-SUFFIX,starryblu.com,Wise/iFast
+- DOMAIN-SUFFIX,starryblu.sg,Wise/iFast
+- DOMAIN-SUFFIX,starryblu.io,Wise/iFast
+- GEOSITE,apple,Apple
+- GEOSITE,microsoft,Microsoft
+- GEOSITE,private,国内直连
+- GEOIP,private,国内直连,no-resolve
+- GEOSITE,cn,国内直连
+- GEOIP,CN,国内直连,no-resolve
+- GEOSITE,geolocation-!cn,国外穿墙
+- MATCH,国外穿墙
+sniffer:
+  enable: true
+  force-dns-mapping: true
+  parse-pure-ip: true
+  sniff:
+    HTTP:
+      ports:
+      - 80
+      - 8080-8880
+      override-destination: true
+    TLS:
+      ports:
+      - 443
+      - 8443
+    QUIC:
+      ports:
+      - 443
+      - 8443
+  skip-domain:
+  - Mijia Cloud
+  - dlg.io.mi.com
+  - +.push.apple.com
